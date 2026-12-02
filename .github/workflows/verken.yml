@@ -1,0 +1,15 @@
+name: Verkenning
+
+on: push
+
+jobs:
+    verken:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Wie en waar ben ik.
+              run: |
+              hostname
+              whoami
+              uname -a
+              ls -la
+
